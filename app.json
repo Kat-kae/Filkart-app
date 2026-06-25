@@ -1,0 +1,87 @@
+{
+  "expo": {
+    "name": "FilKart",
+    "slug": "filkart",
+    "scheme": "filkart",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/filkart_logo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/filkart_logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4a7c3f"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon-foreground.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "edgeToEdgeEnabled": false,
+      "package": "com.filkart.shop",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyCrgkt4iz4-1mtrGrQNi7yLYRTz6s6eGlI"
+        }
+      },
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "filkart.ph",
+              "pathPrefix": "/share"
+            },
+            {
+              "scheme": "https",
+              "host": "filkart.ph",
+              "pathPrefix": "/product"
+            },
+            {
+              "scheme": "https",
+              "host": "filkart.ph",
+              "pathPrefix": "/referral"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ]
+    },
+    "web": {
+      "favicon": "./assets/filkart_logo.png"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#4a7c3f",
+          "image": "./assets/filkart_logo.png",
+          "imageWidth": 200
+        }
+      ],
+      "expo-font",
+      "expo-web-browser",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/filkart_logo.png",
+          "color": "#2E7D32"
+        }
+      ]
+    ],
+    "extra": {
+      "supabaseUrl": "https://hktiibwedhlcvcknmwmq.supabase.co",
+      "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhrdGlpYndlZGhsY3Zja25td21xIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzY3ODIxNjgsImV4cCI6MjA5MjM1ODE2OH0.dr_aZfnsAH2fgsmJdLW7CWSTuAqRFDtxNtH1Ud6Gg3o",
+      "googleMapsApiKey": "AIzaSyCrgkt4iz4-1mtrGrQNi7yLYRTz6s6eGlI",
+      "eas": {
+        "projectId": "10f3767c-8640-470e-8011-41a7ca4c3889"
+      }
+    }
+  }
+}
